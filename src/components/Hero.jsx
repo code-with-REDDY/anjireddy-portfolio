@@ -52,24 +52,6 @@ export default function Hero() {
                     </button>
                 </div>
 
-                <div className="hero-stats">
-                    <div className="hero-stat">
-                        <span className="hero-stat-number">3+</span>
-                        <span className="hero-stat-label">Years Experience</span>
-                    </div>
-                    <div className="hero-stat">
-                        <span className="hero-stat-number">20+</span>
-                        <span className="hero-stat-label">Projects Built</span>
-                    </div>
-                    <div className="hero-stat">
-                        <span className="hero-stat-number">10+</span>
-                        <span className="hero-stat-label">Happy Clients</span>
-                    </div>
-                    <div className="hero-stat">
-                        <span className="hero-stat-number">5K+</span>
-                        <span className="hero-stat-label">GitHub Commits</span>
-                    </div>
-                </div>
             </div>
         </section>
     );
